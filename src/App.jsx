@@ -319,8 +319,9 @@ export default function CompPhilosophyGenerator() {
     setError("");
     setOutput("");
     try {
-      const userPrompt = buildUserPrompt(formData);
-      const response = await fetch("https://api.anthropic.com/v1/messages", {
+      const userPrompt = buildUserPrompt(formData);/api/generate
+      
+      const response = await fetch("", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
