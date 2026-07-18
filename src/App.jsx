@@ -319,9 +319,8 @@ export default function CompPhilosophyGenerator() {
     setError("");
     setOutput("");
     try {
-      const userPrompt = buildUserPrompt(formData);/api/generate
-      
-      const response = await fetch("", {
+      const userPrompt = buildUserPrompt(formData);
+      const response = await fetch("/api/generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
