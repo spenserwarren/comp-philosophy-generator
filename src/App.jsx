@@ -575,7 +575,7 @@ export default function CompPhilosophyGenerator() {
     },
     outputSection: {
       maxWidth: "720px",
-      margin: "0 auto",
+      margin: "0",
       padding: "48px 24px",
     },
     outputCard: {
