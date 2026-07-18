@@ -438,6 +438,7 @@ export default function CompPhilosophyGenerator() {
       maxWidth: "720px",
       margin: "0 auto",
       padding: "48px 24px",
+      textAlign: "left",
     },
     sectionBadge: {
       display: "inline-block",
@@ -449,6 +450,7 @@ export default function CompPhilosophyGenerator() {
       fontWeight: "600",
       marginBottom: "12px",
       letterSpacing: "0.05em",
+      textAlign: "left",
     },
     sectionTitle: {
       fontSize: "28px",
@@ -456,11 +458,13 @@ export default function CompPhilosophyGenerator() {
       color: "#1a1a2e",
       marginBottom: "6px",
       fontFamily: "Georgia, serif",
+      textAlign: "left",
     },
     sectionSubtitle: {
       color: "#64748b",
       fontSize: "15px",
       marginBottom: "36px",
+      textAlign: "left",
     },
     card: {
       background: "white",
@@ -476,6 +480,7 @@ export default function CompPhilosophyGenerator() {
       color: "#374151",
       marginBottom: "8px",
       lineHeight: "1.4",
+      textAlign: "left",
     },
     input: {
       width: "100%",
@@ -575,7 +580,7 @@ export default function CompPhilosophyGenerator() {
     },
     outputSection: {
       maxWidth: "720px",
-      margin: "0",
+      margin: "0 auto",
       padding: "48px 24px",
     },
     outputCard: {
